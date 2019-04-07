@@ -1,1 +1,1 @@
-Avichil-Sixteen is a wetware gravitational bundle. It depends of a special graph of twelve, four digit numbers. The primary purpose of the technology is to produce an orange light that has thrusting properties. 
+Avichil-Sixteen is a wetware gravitational bundle. It depends of a special graph of eleven, four digit numbers. The primary purpose of the technology is to produce an orange light that has thrusting properties. 
